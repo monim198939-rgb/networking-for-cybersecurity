@@ -1,6 +1,6 @@
 # Networking for Cybersecurity
 
-A structured, beginner-friendly networking knowledge base for cybersecurity learners. This repository covers networking fundamentals, OSI and TCP/IP models, protocols, IP addressing, subnetting, common ports, network security, Wireshark, and practical Linux commands.
+A structured, beginner-friendly networking knowledge base for cybersecurity learners. This repository covers networking fundamentals, OSI and TCP/IP models, core protocols, IP addressing, subnetting, common ports, network security, Wireshark, and practical Linux commands.
 
 > **Learning focus:** Build the networking foundation needed for SOC analysis, blue-team operations, troubleshooting, and ethical cybersecurity labs.
 
@@ -8,12 +8,12 @@ A structured, beginner-friendly networking knowledge base for cybersecurity lear
 
 | Section | Topics |
 |---|---|
-| [01 — Networking Fundamentals](01-networking-fundamentals/Applications-and-Use-Cases.md) | Network devices, types, and real-world uses |
+| [01 — Networking Fundamentals](01-networking-fundamentals/Applications-and-Use-Cases.md) | Network concepts, devices, types, and real-world uses |
 | [02 — OSI and TCP/IP Models](02-osi-and-tcp-ip-model/) | OSI seven layers and TCP/IP architecture |
-| [03 — Network Protocols](02-network-protocols/) | ARP, DNS, DHCP/DORA, TCP vs UDP |
-| [04 — IP Addressing](03-ip-addressing/) | IPv4, binary, subnetting, VLSM |
-| [05 — Ports and Services](04-ports-and-services/Common-Ports.md) | Common ports and their purposes |
-| [06 — Network Security](08-network-security/Network-Security-Fundamentals.md) | Firewall, VPN, IDS, IPS, NAT, proxy |
+| [03 — Network Protocols](02-network-protocols/) | [TCP](02-network-protocols/TCP-Protocol.md), [UDP](02-network-protocols/UDP-Protocol.md), [TCP vs UDP](02-network-protocols/TCP-vs-UDP.md), [ARP](02-network-protocols/ARP.md), [DNS](02-network-protocols/DNS.md), [DHCP/DORA](02-network-protocols/DHCP-and-DORA.md) |
+| [04 — IP Addressing](03-ip-addressing/) | IPv4, binary conversion, subnetting, and VLSM |
+| [05 — Ports and Services](04-ports-and-services/Common-Ports.md) | Common ports, transport protocols, and services |
+| [06 — Network Security](08-network-security/Network-Security-Fundamentals.md) | Firewall, VPN, IDS, IPS, NAT, and proxy |
 | [07 — Wireshark](09-wireshark/Wireshark-Basics.md) | Packet capture and beginner traffic analysis |
 | [08 — Linux Networking Labs](06-practical-labs/Linux-Networking-Commands.md) | Safe Linux networking commands |
 
@@ -35,6 +35,12 @@ A structured, beginner-friendly networking knowledge base for cybersecurity lear
 ├── 01-networking-fundamentals/
 ├── 02-osi-and-tcp-ip-model/
 ├── 02-network-protocols/
+│   ├── ARP.md
+│   ├── DNS.md
+│   ├── DHCP-and-DORA.md
+│   ├── TCP-Protocol.md
+│   ├── TCP-vs-UDP.md
+│   └── UDP-Protocol.md
 ├── 03-ip-addressing/
 ├── 04-ports-and-services/
 ├── 06-practical-labs/
@@ -44,6 +50,10 @@ A structured, beginner-friendly networking knowledge base for cybersecurity lear
 ├── LICENSE
 └── README.md
 ```
+
+## Quality and accuracy notes
+
+Protocol descriptions are written for learning and should be checked against the linked standards when implementing or troubleshooting real systems. Port numbers are conventions, not proof of an application's identity. Packet observations should be interpreted in context and correlated with other evidence.
 
 ## Safe and responsible use
 
